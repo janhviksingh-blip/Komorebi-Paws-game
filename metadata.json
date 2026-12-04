@@ -1,0 +1,6 @@
+{
+  "name": "Komorebi Paws",
+  "description": "Guide a sky-bound anime cat through a magical floating forest of sunlit islands, wind currents, and spirit shrines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
